@@ -1,0 +1,27 @@
+[
+	{
+		"titulo": "Como criar um currículo de destaque",
+		"texto": "Dicas práticas para montar um currículo que chame a atenção dos recrutadores.",
+		"link": "https://exemplo.com/artigo1"
+	},
+	{
+		"titulo": "Erros comuns ao enviar currículo",
+		"texto": "Veja o que evitar na hora de enviar seu currículo para aumentar suas chances.",
+		"link": "https://exemplo.com/artigo2"
+	},
+	{
+		"titulo": "Como se preparar para entrevistas",
+		"texto": "Saiba como se destacar nas entrevistas de emprego e conquistar a vaga dos sonhos.",
+		"link": "https://exemplo.com/artigo3"
+	},
+	{
+		"titulo": "A importância do networking",
+		"texto": "Descubra como criar conexões profissionais pode abrir portas no mercado de trabalho.",
+		"link": "https://exemplo.com/artigo4"
+	},
+	{
+		"titulo": "Como escolher o curso certo",
+		"texto": "Orientações para selecionar cursos que realmente agreguem à sua carreira.",
+		"link": "https://exemplo.com/artigo5"
+	}
+]

@@ -1,0 +1,233 @@
+body {
+	margin: 0;
+	font-family: Arial, Helvetica, sans-serif;
+    background-color: #FFFCF5;
+
+}
+
+.navbar {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	padding: 10px 30px;
+}
+
+.navbar-logo img {
+	height: 5rem;
+	width: auto;
+}
+
+.navbar-links {
+	list-style: none;
+	display: flex;
+	gap: 30px;
+	margin: 0;
+	padding: 0;
+}
+
+.navbar-links li {
+	display: inline;
+}
+
+.navbar-links a {
+	color: #222;
+	text-decoration: none;
+	font-size: 1.1em;
+	transition: color 0.2s;
+}
+
+.navbar-links a:hover {
+	color: #0D47A1;
+}
+
+/* Estilos para o formulário de envio de currículo */
+#curriculo {
+	background: #fff;
+	max-width: 500px;
+	margin: 40px auto 0 auto;
+	padding: 32px 28px 24px 28px;
+	border-radius: 12px;
+	box-shadow: 0 2px 16px rgba(0,0,0,0.07);
+}
+
+#curriculo h2 {
+	text-align: center;
+	color: #0D47A1;
+	margin-bottom: 24px;
+}
+
+#curriculoForm label {
+	font-weight: 600;
+	color: #222;
+}
+
+#curriculoForm input[type="text"],
+#curriculoForm input[type="email"],
+#curriculoForm input[type="file"],
+#curriculoForm textarea {
+	width: 100%;
+	padding: 10px;
+	margin-top: 4px;
+	margin-bottom: 16px;
+	border: 1px solid #ccc;
+	border-radius: 6px;
+	font-size: 1em;
+	box-sizing: border-box;
+}
+
+#curriculoForm textarea {
+	resize: vertical;
+	min-height: 80px;
+}
+
+#curriculoForm button[type="submit"] {
+	width: 100%;
+	background: #0D47A1;
+	color: #fff;
+	border: none;
+	padding: 12px;
+	border-radius: 6px;
+	font-size: 1.1em;
+	font-weight: bold;
+	cursor: pointer;
+	transition: background 0.2s;
+}
+
+#curriculoForm button[type="submit"]:hover {
+	background: #08306b;
+}
+
+#formStatus {
+	margin-top: 16px;
+	text-align: center;
+	font-weight: 600;
+	color: #0D47A1;
+}
+
+/* Carrossel de artigos */
+.carrossel-artigos {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	margin-bottom: 32px;
+	gap: 10px;
+}
+
+.carrossel-container {
+	width: 100%;
+	max-width: 1200px;
+	min-height: 180px;
+	overflow: hidden;
+	position: relative;
+	border-radius: 10px;
+	display: flex;
+	align-items: stretch;
+	justify-content: flex-start;
+	gap: 18px;
+	padding: 18px 10px;
+	box-sizing: border-box;
+}
+
+.carrossel-item {
+	flex: 1 0 22%;
+	min-width: 0;
+	max-width: 25%;
+	background: #fff;
+	border-radius: 8px;
+	box-shadow: 0 1px 4px rgba(0,0,0,0.04);
+	padding: 18px 14px;
+	box-sizing: border-box;
+	text-align: left;
+	display: flex;
+	flex-direction: column;
+	align-items: flex-start;
+	justify-content: flex-start;
+	transition: box-shadow 0.2s;
+	opacity: 0.7;
+	pointer-events: none;
+}
+.carrossel-item.ativo {
+	opacity: 1;
+	pointer-events: auto;
+	box-shadow: 0 2px 12px rgba(13,71,161,0.10);
+}
+.carrossel-item h3 {
+	margin: 0 0 8px 0;
+	color: #0D47A1;
+	font-size: 1.1em;
+}
+.carrossel-item p {
+	margin: 0 0 12px 0;
+	color: #222;
+	font-size: 0.98em;
+}
+.carrossel-item a {
+	color: #0D47A1;
+	text-decoration: underline;
+	font-size: 0.97em;
+	margin-top: auto;
+}
+
+@media (max-width: 900px) {
+	.carrossel-container {
+		flex-wrap: wrap;
+		gap: 10px;
+	}
+	.carrossel-item {
+		max-width: 48%;
+		flex-basis: 48%;
+	}
+}
+@media (max-width: 600px) {
+	.carrossel-container {
+		flex-direction: column;
+		gap: 8px;
+	}
+	.carrossel-item {
+		max-width: 100%;
+		flex-basis: 100%;
+	}
+}
+
+.carrossel-btn {
+	background: #0D47A1;
+	color: white;
+	border: none;
+	border-radius: 50%;
+	width: 36px;
+	height: 36px;
+	font-size: 1.3em;
+	cursor: pointer;
+	transition: background 0.2s;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+}
+.carrossel-btn:hover {
+	background: #08306b;
+}
+
+/* Sobre Nós */
+#sobre {
+	max-width: 600px;
+	margin: 48px auto 32px auto;
+	padding: 32px 28px 24px 28px;
+	border-radius: 12px;
+	box-shadow: 0 2px 16px rgba(0,0,0,0.07);
+	text-align: center;
+    background-color: white;
+}
+#sobre h2 {
+	color: #0D47A1;
+	margin-bottom: 18px;
+	font-size: 2em;
+}
+#sobre p {
+	color: #222;
+	font-size: 1.15em;
+	line-height: 1.7;
+	margin: 0;
+}
+#sobre strong {
+	color: #0D47A1;
+}
